@@ -19,19 +19,19 @@
   GEPRUEFT: pro Serie das Datum des letzten Abgleichs mit den offiziellen Quellen
 */
 
-const STAND = "2026-11-16";
+const STAND = "2026-11-23";
 
 // Wann die Termine jeder Serie zuletzt mit den offiziellen Quellen abgeglichen wurden (JJJJ-MM-TT)
 const GEPRUEFT = {
-  f1: "2026-11-16", nascar: "2026-11-02", indycar: "2026-11-16", dtm: "2026-11-16",
-  wec: "2026-11-02", wrc: "2026-11-16", imsa: "2026-11-16", supercars: "2026-11-16",
-  "formel-e": "2026-11-16", f2: "2026-11-16", f3: "2026-10-28", f1academy: "2026-11-16", superformula: "2026-11-16", indynxt: "2026-11-16",
-  motogp: "2026-11-16", moto2: "2026-11-16", moto3: "2026-11-16", wsbk: "2026-10-28", mxgp: "2026-11-16", gtwc: "2026-10-28",
-  igtc: "2026-10-28", elms: "2026-10-28", supergt: "2026-10-28", britishgt: "2026-10-28", nls: "2026-11-02", "24h-lemans": "2026-10-28",
-  "24h-nbr": "2026-10-28", "24h-spa": "2026-10-28", "24h-daytona": "2026-11-16", "24h-dubai": "2026-11-16", "nascar-oreilly": "2026-11-02", "nascar-trucks": "2026-11-02",
-  nhra: "2026-10-28", btcc: "2026-10-28", supercup: "2026-11-02", wrc2: "2026-11-16", erc: "2026-11-16", worldrx: "2026-11-16",
-  "gtwc-america": "2026-10-29", "gtwc-asia": "2026-10-29", "gtwc-australia": "2026-11-16", "alms": "2026-11-09", "lmcup": "2026-10-29", "24h-series": "2026-11-16", "worldssp": "2026-10-29", "ewc": "2026-10-29",
-  "iomtt": "2026-10-29", "supercross": "2026-11-16", "promx": "2026-10-29", "speedway": "2026-11-16", "w2rc": "2026-11-16", "macau": "2026-11-09", "roc": "2026-11-16", "pikes": "2026-10-29",
+  f1: "2026-11-23", nascar: "2026-11-23", indycar: "2026-11-23", dtm: "2026-11-23",
+  wec: "2026-11-23", wrc: "2026-11-23", imsa: "2026-11-23", supercars: "2026-11-23",
+  "formel-e": "2026-11-23", f2: "2026-11-23", f3: "2026-11-23", f1academy: "2026-11-23", superformula: "2026-11-16", indynxt: "2026-11-23",
+  motogp: "2026-11-23", moto2: "2026-11-23", moto3: "2026-11-23", wsbk: "2026-11-23", mxgp: "2026-11-23", gtwc: "2026-11-23",
+  igtc: "2026-11-23", elms: "2026-11-23", supergt: "2026-11-23", britishgt: "2026-11-23", nls: "2026-11-23", "24h-lemans": "2026-11-23",
+  "24h-nbr": "2026-11-23", "24h-spa": "2026-11-23", "24h-daytona": "2026-11-23", "24h-dubai": "2026-11-23", "nascar-oreilly": "2026-11-02", "nascar-trucks": "2026-11-02",
+  nhra: "2026-11-23", btcc: "2026-11-23", supercup: "2026-11-02", wrc2: "2026-11-23", erc: "2026-11-23", worldrx: "2026-11-23",
+  "gtwc-america": "2026-11-23", "gtwc-asia": "2026-11-23", "gtwc-australia": "2026-11-23", "alms": "2026-11-23", "lmcup": "2026-11-23", "24h-series": "2026-11-23", "worldssp": "2026-11-23", "ewc": "2026-11-23",
+  "iomtt": "2026-11-23", "supercross": "2026-11-23", "promx": "2026-11-23", "speedway": "2026-11-23", "w2rc": "2026-11-23", "macau": "2026-11-09", "roc": "2026-11-23", "pikes": "2026-11-23",
 };
 
 // Gruppen im Auswahlmenü der App, in dieser Reihenfolge. Jede Serie nennt ihre Gruppe in `kategorie`.
@@ -101,7 +101,7 @@ const SERIEN = [
   { id: "lmcup",          name: "Le Mans Cup",          info: "LMP3- und GT3-Rennen im Rahmen der ELMS",     farbe: "#7d6fd0", kurz: "LMC",   dauer: 120, kategorie: "sportwagen" },
   { id: "24h-series",     name: "24H Series",           info: "12- und 24-Stunden-Rennen für GT und Tourenwagen", farbe: "#9c7a3c", kurz: "24HS", dauer: 720, kategorie: "sportwagen" },
   { id: "worldssp",       name: "WorldSSP",             info: "Supersport-WM im Rahmen der WorldSBK",        farbe: "#d1495b", kurz: "WSSP",  dauer: 35, kategorie: "motorrad" },
-  { id: "ewc",            name: "FIM EWC",              info: "Motorrad-Langstrecken-WM: 24h Le Mans, Suzuka 8h, Bol d'Or",  farbe: "#8f2d56", kurz: "EWC",   dauer: 480, kategorie: "motorrad" },
+  { id: "ewc",            name: "FIM EWC",              info: "Motorrad-Langstrecken-WM: 24h Le Mans, Spa, Suzuka 8h, Bol d'Or",  farbe: "#8f2d56", kurz: "EWC",   dauer: 480, kategorie: "motorrad" },
   { id: "iomtt",          name: "Isle of Man TT",       info: "Straßenrennen auf der Isle of Man",           farbe: "#2e7d32", kurz: "TT",    dauer: 90, kategorie: "motorrad" },
   { id: "supercross",     name: "AMA Supercross",       info: "Stadion-Supercross in den USA",              farbe: "#f2a900", kurz: "SX",    dauer: 180, kategorie: "motorrad" },
   { id: "promx",          name: "AMA Pro Motocross",    info: "US-Motocross-Meisterschaft im Sommer",        farbe: "#a8761c", kurz: "MX",    dauer: 240, kategorie: "motorrad" },
@@ -234,7 +234,7 @@ const RENNEN = [
   ["wec", "6 Stunden von Imola", "Autodromo Enzo e Dino Ferrari, Italien", "2027-04-11", "13:00", "Europe/Rome", false],
   ["wec", "6 Stunden von Silverstone", "Silverstone Circuit, Großbritannien", "2027-04-25", "12:00", "Europe/London", false],
   ["wec", "6 Stunden von Spa-Francorchamps", "Circuit de Spa-Francorchamps, Belgien", "2027-05-15", "13:00", "Europe/Brussels", false],
-  ["wec", "24 Stunden von Le Mans", "Circuit de la Sarthe, Frankreich", "2027-06-12", "16:00", "Europe/Paris", false],
+  ["wec", "24 Stunden von Le Mans", "Circuit de la Sarthe, Frankreich", "2027-06-12", "16:00", "Europe/Paris", true],
   ["wec", "6 Stunden von São Paulo", "Interlagos, Brasilien", "2027-07-11", "11:30", "America/Sao_Paulo", false],
   ["wec", "Lone Star Le Mans", "Circuit of the Americas, Austin, USA", "2027-09-12", "12:00", "America/Chicago", false],
   ["wec", "6 Stunden von Fuji", "Fuji Speedway, Japan", "2027-09-26", "11:00", "Asia/Tokyo", false],
@@ -405,8 +405,8 @@ const RENNEN = [
   ["formel-e", "Tokyo E-Prix · Rennen 2", "Tokyo Street Circuit, Japan", "2027-07-25", "15:05", "Asia/Tokyo", false],
 
   // ───────── Formel 2 · Rest 2026 (Zeit = Hauptrennen am Sonntag) ─────────
-  ["f2", "Katar · Hauptrennen", "Lusail International Circuit, Katar", "2026-11-29", "14:55", "Asia/Qatar", false],
-  ["f2", "Abu Dhabi · Hauptrennen", "Yas Marina Circuit, VAE", "2026-12-06", "12:55", "Asia/Dubai", false],
+  ["f2", "Katar · Hauptrennen", "Lusail International Circuit, Katar", "2026-11-29", "15:00", "Asia/Qatar", true],
+  ["f2", "Abu Dhabi · Hauptrennen", "Yas Marina Circuit, VAE", "2026-12-06", "13:15", "Asia/Dubai", true],
 
   // ───────── Formel 2 · 2027 (Hauptrennen am Sonntag, Zeiten geschätzt) ─────────
   ["f2", "Bahrain · Hauptrennen", "Bahrain International Circuit, Sakhir", "2027-03-14", "13:55", "Asia/Bahrain", false],
@@ -473,7 +473,7 @@ const RENNEN = [
   ["24h-nbr", "24 Stunden Nürburgring", "Nürburgring-Nordschleife", "2027-05-29", "15:30", "Europe/Berlin", false],
 
   // ───────── 24h Le Mans (auch in WEC) ─────────
-  ["24h-lemans", "24 Stunden von Le Mans", "Circuit de la Sarthe, Frankreich", "2027-06-12", "16:00", "Europe/Paris", false],
+  ["24h-lemans", "24 Stunden von Le Mans", "Circuit de la Sarthe, Frankreich", "2027-06-12", "16:00", "Europe/Paris", true],
 
   // ───────── 24h Spa (auch in GT World Challenge und IGTC) ─────────
   ["24h-spa", "24 Stunden von Spa", "Circuit de Spa-Francorchamps, Belgien", "2027-06-26", "16:30", "Europe/Brussels", false],
@@ -724,10 +724,10 @@ const RENNEN = [
   ["mxgp", "MXGP von Argentinien", "Bariloche, Argentinien", "2027-03-14", "13:15", "America/Argentina/Buenos_Aires", false],
   ["mxgp", "MXGP von Italien", "Montevarchi, Italien", "2027-03-28", "13:15", "Europe/Rome", false],
   ["mxgp", "MXGP von Sardinien", "Riola Sardo, Italien", "2027-04-04", "13:15", "Europe/Rome", false],
-  ["mxgp", "MXGP von Spanien", "Spanien (Strecke folgt)", "2027-04-18", "13:15", "Europe/Madrid", false],
+  ["mxgp", "MXGP von Extremadura", "Mérida, Spanien", "2027-04-18", "13:15", "Europe/Madrid", false],
   ["mxgp", "MXGP von Trentino", "Trentino, Italien", "2027-04-25", "13:15", "Europe/Rome", false],
   ["mxgp", "MXGP von China", "Shanghai, China", "2027-05-02", "13:15", "Asia/Shanghai", false],
-  ["mxgp", "MXGP von Portugal", "Portugal (Strecke folgt)", "2027-05-23", "13:15", "Europe/Lisbon", false],
+  ["mxgp", "MXGP von Portugal", "Águeda, Portugal", "2027-05-23", "13:15", "Europe/Lisbon", false],
   ["mxgp", "MXGP von Frankreich", "Saint-Jean-d'Angély, Frankreich", "2027-05-30", "13:15", "Europe/Paris", false],
   ["mxgp", "MXGP von Lettland", "Ķegums, Lettland", "2027-06-13", "13:15", "Europe/Riga", false],
   ["mxgp", "MXGP von Deutschland", "Teutschenthal", "2027-06-20", "13:15", "Europe/Berlin", false],
@@ -739,7 +739,7 @@ const RENNEN = [
   ["mxgp", "MXGP der Türkei", "Afyonkarahisar, Türkei", "2027-09-05", "13:15", "Europe/Istanbul", false],
   ["mxgp", "MXGP von Ziyang", "Ziyang, Sichuan, China", "2027-09-12", "13:15", "Asia/Shanghai", false],
   ["mxgp", "MXGP von Australien", "Darwin, Australien", "2027-09-19", "13:15", "Australia/Darwin", false],
-  ["mxgp", "MXGP der Schweiz", "Schweiz (Strecke folgt)", "2027-10-03", "13:15", "Europe/Zurich", false],
+  ["mxgp", "MXGP der Schweiz (Finale)", "Payerne (Combremont-le-Petit), Schweiz", "2027-10-03", "13:15", "Europe/Zurich", false],
 
   // ───────── GT World Challenge America · 2027 (vorläufig; Texas 8h auch in IGTC) ─────────
   ["gtwc-america", "3 Stunden von Sonoma", "Sonoma Raceway, Kalifornien", "2027-04-04", "12:30", "America/Los_Angeles", false],
@@ -825,6 +825,7 @@ const RENNEN = [
   // ───────── Langstrecken-WM Motorrad (EWC) · 2027 ─────────
   ["ewc", "24 Heures Motos", "Circuit Bugatti, Le Mans, Frankreich", "2027-04-10", "15:00", "Europe/Paris", false],
   ["ewc", "8 Stunden von Spa", "Circuit de Spa-Francorchamps, Belgien", "2027-06-05", "13:00", "Europe/Brussels", false],
+  ["ewc", "6 Stunden von Spa (neu)", "Circuit de Spa-Francorchamps, Belgien", "2027-06-06", "11:00", "Europe/Brussels", false],
   ["ewc", "Suzuka 8 Stunden", "Suzuka Circuit, Japan", "2027-07-04", "11:30", "Asia/Tokyo", false],
   ["ewc", "Bol d'Or (24 Stunden)", "Circuit Paul Ricard, Frankreich", "2027-09-18", "15:00", "Europe/Paris", false],
 
@@ -911,6 +912,8 @@ const OFFEN = [
   ["superformula", "2027: Ob Suzuka, Motegi und Fuji wieder Doppelrennen (Samstag + Sonntag) sind, ist noch nicht bestätigt"],
   ["supercross", "SuperMotocross-Playoffs 2027 am 11., 18. und 25. September, Orte werden im Januar bekannt gegeben"],
   ["speedway", "2027: Lauf am 12. Juni, Ort noch offen"],
-  ["24h-series", "Middle East Trophy 2026/27: Yas 12h und 6h Abu Dhabi wegen der Lage am Golf unsicher, Kyalami ersetzt die 24h Dubai"],
+  ["24h-series", "Middle East Trophy 2026/27 (Yas 12h, 6h Abu Dhabi) wegen der Lage am Golf ausgesetzt, die 24h Kyalami ersetzen die 24h Dubai"],
+  ["24h-dubai", "24h Dubai 2028: ob das Rennen nach Dubai zurückkehrt, ist noch offen"],
+  ["roc", "Race of Champions 2028: Ort und Termin noch nicht bekannt"],
   ["macau", "74. Macau Grand Prix im November 2027, Termin noch nicht veröffentlicht"],
 ];
