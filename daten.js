@@ -19,19 +19,19 @@
   GEPRUEFT: pro Serie das Datum des letzten Abgleichs mit den offiziellen Quellen
 */
 
-const STAND = "2026-11-23";
+const STAND = "2026-11-30";
 
 // Wann die Termine jeder Serie zuletzt mit den offiziellen Quellen abgeglichen wurden (JJJJ-MM-TT)
 const GEPRUEFT = {
-  f1: "2026-11-23", nascar: "2026-11-23", indycar: "2026-11-23", dtm: "2026-11-23",
-  wec: "2026-11-23", wrc: "2026-11-23", imsa: "2026-11-23", supercars: "2026-11-23",
-  "formel-e": "2026-11-23", f2: "2026-11-23", f3: "2026-11-23", f1academy: "2026-11-23", superformula: "2026-11-16", indynxt: "2026-11-23",
+  f1: "2026-11-30", nascar: "2026-11-23", indycar: "2026-11-23", dtm: "2026-11-23",
+  wec: "2026-11-23", wrc: "2026-11-30", imsa: "2026-11-30", supercars: "2026-11-23",
+  "formel-e": "2026-11-30", f2: "2026-11-30", f3: "2026-11-23", f1academy: "2026-11-23", superformula: "2026-11-30", indynxt: "2026-11-23",
   motogp: "2026-11-23", moto2: "2026-11-23", moto3: "2026-11-23", wsbk: "2026-11-23", mxgp: "2026-11-23", gtwc: "2026-11-23",
   igtc: "2026-11-23", elms: "2026-11-23", supergt: "2026-11-23", britishgt: "2026-11-23", nls: "2026-11-23", "24h-lemans": "2026-11-23",
-  "24h-nbr": "2026-11-23", "24h-spa": "2026-11-23", "24h-daytona": "2026-11-23", "24h-dubai": "2026-11-23", "nascar-oreilly": "2026-11-02", "nascar-trucks": "2026-11-02",
-  nhra: "2026-11-23", btcc: "2026-11-23", supercup: "2026-11-02", wrc2: "2026-11-23", erc: "2026-11-23", worldrx: "2026-11-23",
-  "gtwc-america": "2026-11-23", "gtwc-asia": "2026-11-23", "gtwc-australia": "2026-11-23", "alms": "2026-11-23", "lmcup": "2026-11-23", "24h-series": "2026-11-23", "worldssp": "2026-11-23", "ewc": "2026-11-23",
-  "iomtt": "2026-11-23", "supercross": "2026-11-23", "promx": "2026-11-23", "speedway": "2026-11-23", "w2rc": "2026-11-23", "macau": "2026-11-09", "roc": "2026-11-23", "pikes": "2026-11-23",
+  "24h-nbr": "2026-11-23", "24h-spa": "2026-11-23", "24h-daytona": "2026-11-30", "24h-dubai": "2026-11-23", "nascar-oreilly": "2026-11-30", "nascar-trucks": "2026-11-30",
+  nhra: "2026-11-23", btcc: "2026-11-23", supercup: "2026-11-30", wrc2: "2026-11-30", erc: "2026-11-30", worldrx: "2026-11-30",
+  "gtwc-america": "2026-11-23", "gtwc-asia": "2026-11-23", "gtwc-australia": "2026-11-23", "alms": "2026-11-30", "lmcup": "2026-11-23", "24h-series": "2026-11-23", "worldssp": "2026-11-23", "ewc": "2026-11-23",
+  "iomtt": "2026-11-23", "supercross": "2026-11-30", "promx": "2026-11-23", "speedway": "2026-11-30", "w2rc": "2026-11-30", "macau": "2026-11-30", "roc": "2026-11-30", "pikes": "2026-11-23",
 };
 
 // Gruppen im Auswahlmenü der App, in dieser Reihenfolge. Jede Serie nennt ihre Gruppe in `kategorie`.
@@ -114,7 +114,6 @@ const SERIEN = [
 
 const RENNEN = [
   // ───────── Formel 1 · Rest 2026 ─────────
-  ["f1", "Großer Preis der USA", "Circuit of The Americas, Austin, USA", "2026-10-25", "14:00", "America/Chicago", true],
   ["f1", "Großer Preis von Mexiko", "Autódromo Hermanos Rodríguez, Mexiko-Stadt", "2026-11-01", "14:00", "America/Mexico_City", true],
   ["f1", "Großer Preis von São Paulo", "Interlagos, São Paulo, Brasilien", "2026-11-08", "14:00", "America/Sao_Paulo", true],
   ["f1", "Großer Preis von Las Vegas", "Las Vegas Strip Circuit, USA", "2026-11-21", "20:00", "America/Los_Angeles", true],
@@ -147,7 +146,6 @@ const RENNEN = [
   ["f1", "Großer Preis von Abu Dhabi", "Yas Marina Circuit", "2027-12-12", "17:00", "Asia/Dubai", false],
 
   // ───────── NASCAR Cup · Rest 2026 ─────────
-  ["nascar", "Talladega (Playoffs)", "Talladega Superspeedway, Alabama", "2026-10-25", "14:00", "America/New_York", true],
   ["nascar", "Martinsville (Playoffs)", "Martinsville Speedway, Virginia", "2026-11-01", "14:00", "America/New_York", true],
   ["nascar", "Championship Race", "Homestead-Miami Speedway, Florida", "2026-11-08", "15:00", "America/New_York", true],
   // ───────── NASCAR Cup · 2027 (Startzeiten folgen) ─────────
@@ -272,7 +270,6 @@ const RENNEN = [
   ["imsa", "Motul Petit Le Mans", "Michelin Raceway Road Atlanta, Georgia", "2027-10-09", "12:10", "America/New_York", false],
 
   // ───────── Supercars · Rest 2026 (Zeit = Hauptrennen am Sonntag) ─────────
-  ["supercars", "Gold Coast 500", "Surfers Paradise, Queensland", "2026-10-25", "14:30", "Australia/Brisbane", false],
   ["supercars", "Sandown 500", "Sandown Raceway, Melbourne", "2026-11-08", "11:30", "Australia/Melbourne", false],
   ["supercars", "Adelaide Grand Final", "Adelaide Street Circuit", "2026-11-29", "15:15", "Australia/Adelaide", true],
   // ───────── Supercars · 2027 (Zeit = Hauptrennen am Sonntag, geschätzt) ─────────
@@ -603,7 +600,6 @@ const RENNEN = [
   ["nascar-oreilly", "Championship Race", "Homestead-Miami Speedway, Florida", "2027-11-13", "19:30", "America/New_York", false],
 
   // ───────── NASCAR Truck Series · Rest 2026 (Zeiten in US-Ostküstenzeit) ─────────
-  ["nascar-trucks", "Martinsville (Playoffs)", "Martinsville Speedway, Virginia", "2026-10-30", "19:30", "America/New_York", false],
   ["nascar-trucks", "Championship Race", "Homestead-Miami Speedway, Florida", "2026-11-06", "19:30", "America/New_York", true],
 
   // ───────── NASCAR Truck Series · 2027 (Startzeiten folgen) ─────────
@@ -775,10 +771,10 @@ const RENNEN = [
   // ───────── Asian Le Mans Series · 2026/27 (wegen der Lage am Golf komplett in Europa) ─────────
   ["alms", "4 Stunden von Le Castellet · Rennen 1", "Circuit Paul Ricard, Frankreich", "2026-11-14", "11:00", "Europe/Paris", false],
   ["alms", "4 Stunden von Le Castellet · Rennen 2", "Circuit Paul Ricard, Frankreich", "2026-11-15", "11:00", "Europe/Paris", false],
-  ["alms", "4 Stunden von Jerez · Rennen 1", "Circuito de Jerez, Spanien", "2027-01-16", "11:00", "Europe/Madrid", false],
-  ["alms", "4 Stunden von Jerez · Rennen 2", "Circuito de Jerez, Spanien", "2027-01-17", "11:00", "Europe/Madrid", false],
-  ["alms", "4 Stunden von Portimão · Rennen 1", "Autódromo Internacional do Algarve, Portugal", "2027-02-20", "11:00", "Europe/Lisbon", false],
-  ["alms", "4 Stunden von Portimão · Rennen 2", "Autódromo Internacional do Algarve, Portugal", "2027-02-21", "11:00", "Europe/Lisbon", false],
+  ["alms", "4 Stunden von Jerez · Rennen 1", "Circuito de Jerez, Spanien", "2027-01-16", "13:15", "Europe/Madrid", false],
+  ["alms", "4 Stunden von Jerez · Rennen 2", "Circuito de Jerez, Spanien", "2027-01-17", "13:15", "Europe/Madrid", false],
+  ["alms", "4 Stunden von Portimão · Rennen 1", "Autódromo Internacional do Algarve, Portugal", "2027-02-20", "13:15", "Europe/Lisbon", false],
+  ["alms", "4 Stunden von Portimão · Rennen 2", "Autódromo Internacional do Algarve, Portugal", "2027-02-21", "13:15", "Europe/Lisbon", false],
 
   // ───────── Le Mans Cup · 2027 (Rennen am ELMS-Wochenende, Road to Le Mans vor den 24h) ─────────
   ["lmcup", "Barcelona", "Circuit de Barcelona-Catalunya, Spanien", "2027-03-13", "14:30", "Europe/Madrid", false],
