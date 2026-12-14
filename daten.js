@@ -19,19 +19,19 @@
   GEPRUEFT: pro Serie das Datum des letzten Abgleichs mit den offiziellen Quellen
 */
 
-const STAND = "2026-12-07";
+const STAND = "2026-12-14";
 
 // Wann die Termine jeder Serie zuletzt mit den offiziellen Quellen abgeglichen wurden (JJJJ-MM-TT)
 const GEPRUEFT = {
-  f1: "2026-11-30", nascar: "2026-11-23", indycar: "2026-11-23", dtm: "2026-11-23",
-  wec: "2026-11-23", wrc: "2026-12-07", imsa: "2026-12-07", supercars: "2026-11-23",
-  "formel-e": "2026-12-07", f2: "2026-11-30", f3: "2026-11-23", f1academy: "2026-11-23", superformula: "2026-11-30", indynxt: "2026-11-23",
-  motogp: "2026-12-07", moto2: "2026-11-23", moto3: "2026-11-23", wsbk: "2026-11-23", mxgp: "2026-11-23", gtwc: "2026-11-23",
-  igtc: "2026-11-23", elms: "2026-11-23", supergt: "2026-11-23", britishgt: "2026-11-23", nls: "2026-11-23", "24h-lemans": "2026-11-23",
-  "24h-nbr": "2026-11-23", "24h-spa": "2026-11-23", "24h-daytona": "2026-12-07", "24h-dubai": "2026-12-07", "nascar-oreilly": "2026-11-30", "nascar-trucks": "2026-11-30",
-  nhra: "2026-11-23", btcc: "2026-11-23", supercup: "2026-11-30", wrc2: "2026-12-07", erc: "2026-12-07", worldrx: "2026-12-07",
-  "gtwc-america": "2026-11-23", "gtwc-asia": "2026-11-23", "gtwc-australia": "2026-11-23", "alms": "2026-11-30", "lmcup": "2026-11-23", "24h-series": "2026-12-07", "worldssp": "2026-11-23", "ewc": "2026-11-23",
-  "iomtt": "2026-11-23", "supercross": "2026-11-30", "promx": "2026-11-23", "speedway": "2026-12-07", "w2rc": "2026-12-07", "macau": "2026-12-07", "roc": "2026-11-30", "pikes": "2026-11-23",
+  f1: "2026-11-30", nascar: "2026-12-14", indycar: "2026-11-23", dtm: "2026-11-23",
+  wec: "2026-11-23", wrc: "2026-12-14", imsa: "2026-12-07", supercars: "2026-11-23",
+  "formel-e": "2026-12-14", f2: "2026-11-30", f3: "2026-11-23", f1academy: "2026-11-23", superformula: "2026-11-30", indynxt: "2026-11-23",
+  motogp: "2026-12-14", moto2: "2026-12-14", moto3: "2026-12-14", wsbk: "2026-11-23", mxgp: "2026-11-23", gtwc: "2026-11-23",
+  igtc: "2026-12-14", elms: "2026-11-23", supergt: "2026-11-23", britishgt: "2026-11-23", nls: "2026-11-23", "24h-lemans": "2026-11-23",
+  "24h-nbr": "2026-11-23", "24h-spa": "2026-11-23", "24h-daytona": "2026-12-07", "24h-dubai": "2026-12-14", "nascar-oreilly": "2026-11-30", "nascar-trucks": "2026-11-30",
+  nhra: "2026-11-23", btcc: "2026-11-23", supercup: "2026-11-30", wrc2: "2026-12-14", erc: "2026-12-07", worldrx: "2026-12-14",
+  "gtwc-america": "2026-11-23", "gtwc-asia": "2026-11-23", "gtwc-australia": "2026-11-23", "alms": "2026-11-30", "lmcup": "2026-11-23", "24h-series": "2026-12-14", "worldssp": "2026-11-23", "ewc": "2026-11-23",
+  "iomtt": "2026-11-23", "supercross": "2026-12-14", "promx": "2026-11-23", "speedway": "2026-12-14", "w2rc": "2026-12-14", "macau": "2026-12-14", "roc": "2026-12-14", "pikes": "2026-11-23",
 };
 
 // Gruppen im Auswahlmenü der App, in dieser Reihenfolge. Jede Serie nennt ihre Gruppe in `kategorie`.
@@ -114,7 +114,6 @@ const SERIEN = [
 
 const RENNEN = [
   // ───────── Formel 1 · Rest 2026 ─────────
-  ["f1", "Großer Preis von São Paulo", "Interlagos, São Paulo, Brasilien", "2026-11-08", "14:00", "America/Sao_Paulo", true],
   ["f1", "Großer Preis von Las Vegas", "Las Vegas Strip Circuit, USA", "2026-11-21", "20:00", "America/Los_Angeles", true],
   ["f1", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2026-11-29", "19:00", "Asia/Qatar", true],
   ["f1", "Großer Preis von Abu Dhabi", "Yas Marina Circuit, VAE", "2026-12-06", "17:00", "Asia/Dubai", true],
@@ -145,7 +144,6 @@ const RENNEN = [
   ["f1", "Großer Preis von Abu Dhabi", "Yas Marina Circuit", "2027-12-12", "17:00", "Asia/Dubai", false],
 
   // ───────── NASCAR Cup · Rest 2026 ─────────
-  ["nascar", "Championship Race", "Homestead-Miami Speedway, Florida", "2026-11-08", "15:00", "America/New_York", true],
   // ───────── NASCAR Cup · 2027 (Startzeiten folgen) ─────────
   ["nascar", "The Clash (Showrennen)", "Daytona International Speedway", "2027-02-13", "20:00", "America/New_York", false],
   ["nascar", "Daytona 500", "Daytona International Speedway", "2027-02-21", "14:30", "America/New_York", false],
@@ -224,7 +222,6 @@ const RENNEN = [
   ["dtm", "Hockenheim · Rennen 2", "Hockenheimring Baden-Württemberg", "2027-10-10", "13:30", "Europe/Berlin", false],
 
   // ───────── FIA WEC · Rest 2026 ─────────
-  ["wec", "6 Stunden von Monza (Finale, statt Bahrain)", "Autodromo Nazionale Monza, Italien", "2026-11-08", "11:00", "Europe/Rome", true],
   // ───────── FIA WEC · 2027 ─────────
   ["wec", "Qatar 1812 km", "Lusail International Circuit, Katar", "2027-03-27", "11:00", "Asia/Qatar", false],
   ["wec", "6 Stunden von Imola", "Autodromo Enzo e Dino Ferrari, Italien", "2027-04-11", "13:00", "Europe/Rome", false],
@@ -268,7 +265,6 @@ const RENNEN = [
   ["imsa", "Motul Petit Le Mans", "Michelin Raceway Road Atlanta, Georgia", "2027-10-09", "12:10", "America/New_York", false],
 
   // ───────── Supercars · Rest 2026 (Zeit = Hauptrennen am Sonntag) ─────────
-  ["supercars", "Sandown 500", "Sandown Raceway, Melbourne", "2026-11-08", "11:30", "Australia/Melbourne", false],
   ["supercars", "Adelaide Grand Final", "Adelaide Street Circuit", "2026-11-29", "15:15", "Australia/Adelaide", true],
   // ───────── Supercars · 2027 (Zeit = Hauptrennen am Sonntag, geschätzt) ─────────
   ["supercars", "Sydney Super440", "Sydney Motorsport Park, Eastern Creek", "2027-02-28", "14:00", "Australia/Sydney", false],
@@ -287,91 +283,88 @@ const RENNEN = [
   ["supercars", "Adelaide Grand Final", "Adelaide Street Circuit", "2027-11-28", "14:30", "Australia/Adelaide", false],
 
   // ───────── MotoGP · Rest 2026 (Zeit = Rennen am Sonntag) ─────────
-  ["motogp", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2026-11-08", "19:00", "Asia/Qatar", false],
   ["motogp", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2026-11-22", "13:00", "Europe/Lisbon", true],
   ["motogp", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2026-11-29", "14:00", "Europe/Madrid", true],
 
   // ───────── MotoGP · 2027 (Startzeiten geschätzt) ─────────
-  ["motogp", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "15:00", "Asia/Bangkok", false],
-  ["motogp", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "19:00", "Asia/Qatar", false],
-  ["motogp", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "14:00", "America/Sao_Paulo", false],
-  ["motogp", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "14:00", "America/Argentina/Buenos_Aires", false],
-  ["motogp", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "13:00", "America/Chicago", false],
-  ["motogp", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "14:00", "Europe/Madrid", false],
-  ["motogp", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "14:00", "Europe/Paris", false],
-  ["motogp", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "14:00", "Europe/Rome", false],
-  ["motogp", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "14:00", "Europe/Madrid", false],
-  ["motogp", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "14:00", "Europe/Amsterdam", false],
-  ["motogp", "Großer Preis von Deutschland", "Sachsenring", "2027-07-11", "14:00", "Europe/Berlin", false],
-  ["motogp", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "14:00", "Europe/Prague", false],
-  ["motogp", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "13:00", "Europe/London", false],
-  ["motogp", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "14:00", "Europe/Vienna", false],
-  ["motogp", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "14:00", "Europe/Rome", false],
-  ["motogp", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "14:00", "Europe/Madrid", false],
-  ["motogp", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "14:00", "Europe/Lisbon", false],
-  ["motogp", "Großer Preis von Japan", "Mobility Resort Motegi", "2027-10-17", "14:00", "Asia/Tokyo", false],
-  ["motogp", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "15:00", "Asia/Kuala_Lumpur", false],
-  ["motogp", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "15:00", "Asia/Makassar", false],
-  ["motogp", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "14:00", "Australia/Adelaide", false],
-  ["motogp", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "14:00", "Europe/Madrid", false],
+  ["motogp", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "15:00", "Asia/Bangkok", true],
+  ["motogp", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "20:00", "Asia/Qatar", true],
+  ["motogp", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "15:00", "America/Sao_Paulo", true],
+  ["motogp", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "15:00", "America/Argentina/Buenos_Aires", true],
+  ["motogp", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "14:00", "America/Chicago", true],
+  ["motogp", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "15:00", "Europe/Madrid", true],
+  ["motogp", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "15:00", "Europe/Paris", true],
+  ["motogp", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "15:00", "Europe/Rome", true],
+  ["motogp", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "15:00", "Europe/Madrid", true],
+  ["motogp", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "16:00", "Europe/Amsterdam", true],
+  ["motogp", "Großer Preis von Deutschland", "Sachsenring", "2027-07-11", "14:00", "Europe/Berlin", true],
+  ["motogp", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "16:00", "Europe/Prague", true],
+  ["motogp", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "15:00", "Europe/London", true],
+  ["motogp", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "15:00", "Europe/Vienna", true],
+  ["motogp", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "15:00", "Europe/Rome", true],
+  ["motogp", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "15:00", "Europe/Madrid", true],
+  ["motogp", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "15:00", "Europe/Lisbon", true],
+  ["motogp", "Großer Preis von Japan", "Mobility Resort Motegi", "2027-10-17", "14:00", "Asia/Tokyo", true],
+  ["motogp", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "15:00", "Asia/Kuala_Lumpur", true],
+  ["motogp", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "15:00", "Asia/Makassar", true],
+  ["motogp", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "16:30", "Australia/Adelaide", true],
+  ["motogp", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "15:00", "Europe/Madrid", true],
 
   // ───────── Moto2 · Rest 2026 (Zeit = Rennen am Sonntag) ─────────
-  ["moto2", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2026-11-08", "17:15", "Asia/Qatar", false],
   ["moto2", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2026-11-22", "11:15", "Europe/Lisbon", true],
   ["moto2", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2026-11-29", "12:15", "Europe/Madrid", true],
 
   // ───────── Moto2 · 2027 (Startzeiten geschätzt) ─────────
-  ["moto2", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "13:15", "Asia/Bangkok", false],
-  ["moto2", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "17:15", "Asia/Qatar", false],
-  ["moto2", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "12:15", "America/Sao_Paulo", false],
-  ["moto2", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "12:15", "America/Argentina/Buenos_Aires", false],
-  ["moto2", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "11:15", "America/Chicago", false],
-  ["moto2", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "12:15", "Europe/Madrid", false],
-  ["moto2", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "12:15", "Europe/Paris", false],
-  ["moto2", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "12:15", "Europe/Rome", false],
-  ["moto2", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "12:15", "Europe/Madrid", false],
-  ["moto2", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "12:15", "Europe/Amsterdam", false],
-  ["moto2", "Großer Preis von Deutschland", "Sachsenring", "2027-07-11", "12:15", "Europe/Berlin", false],
-  ["moto2", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "12:15", "Europe/Prague", false],
-  ["moto2", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "11:15", "Europe/London", false],
-  ["moto2", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "12:15", "Europe/Vienna", false],
-  ["moto2", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "12:15", "Europe/Rome", false],
-  ["moto2", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "12:15", "Europe/Madrid", false],
-  ["moto2", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "12:15", "Europe/Lisbon", false],
-  ["moto2", "Großer Preis von Japan", "Mobility Resort Motegi", "2027-10-17", "12:15", "Asia/Tokyo", false],
-  ["moto2", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "13:15", "Asia/Kuala_Lumpur", false],
-  ["moto2", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "13:15", "Asia/Makassar", false],
-  ["moto2", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "12:15", "Australia/Adelaide", false],
-  ["moto2", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "12:15", "Europe/Madrid", false],
+  ["moto2", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "13:20", "Asia/Bangkok", true],
+  ["moto2", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "18:20", "Asia/Qatar", false],
+  ["moto2", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "13:20", "America/Sao_Paulo", true],
+  ["moto2", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "13:20", "America/Argentina/Buenos_Aires", true],
+  ["moto2", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "12:20", "America/Chicago", false],
+  ["moto2", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "13:20", "Europe/Madrid", true],
+  ["moto2", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "13:20", "Europe/Paris", true],
+  ["moto2", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "13:20", "Europe/Rome", true],
+  ["moto2", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "13:20", "Europe/Madrid", true],
+  ["moto2", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "14:20", "Europe/Amsterdam", false],
+  ["moto2", "Großer Preis von Deutschland", "Sachsenring", "2027-07-11", "12:20", "Europe/Berlin", false],
+  ["moto2", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "14:20", "Europe/Prague", false],
+  ["moto2", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "13:20", "Europe/London", true],
+  ["moto2", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "13:20", "Europe/Vienna", true],
+  ["moto2", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "13:20", "Europe/Rome", true],
+  ["moto2", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "13:20", "Europe/Madrid", true],
+  ["moto2", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "13:20", "Europe/Lisbon", true],
+  ["moto2", "Großer Preis von Japan", "Mobility Resort Motegi", "2027-10-17", "12:20", "Asia/Tokyo", false],
+  ["moto2", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "13:20", "Asia/Kuala_Lumpur", true],
+  ["moto2", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "13:20", "Asia/Makassar", true],
+  ["moto2", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "14:50", "Australia/Adelaide", false],
+  ["moto2", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "13:20", "Europe/Madrid", true],
 
   // ───────── Moto3 · Rest 2026 (Zeit = Rennen am Sonntag) ─────────
-  ["moto3", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2026-11-08", "16:00", "Asia/Qatar", false],
   ["moto3", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2026-11-22", "14:30", "Europe/Lisbon", true],
   ["moto3", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2026-11-29", "11:00", "Europe/Madrid", true],
 
   // ───────── Moto3 · 2027 (Startzeiten geschätzt) ─────────
-  ["moto3", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "12:00", "Asia/Bangkok", false],
-  ["moto3", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "16:00", "Asia/Qatar", false],
-  ["moto3", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "11:00", "America/Sao_Paulo", false],
-  ["moto3", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "11:00", "America/Argentina/Buenos_Aires", false],
-  ["moto3", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "10:00", "America/Chicago", false],
-  ["moto3", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "11:00", "Europe/Madrid", false],
-  ["moto3", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "11:00", "Europe/Paris", false],
-  ["moto3", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "11:00", "Europe/Rome", false],
-  ["moto3", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "11:00", "Europe/Madrid", false],
-  ["moto3", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "11:00", "Europe/Amsterdam", false],
+  ["moto3", "Großer Preis von Thailand", "Chang International Circuit, Buriram", "2027-03-07", "12:00", "Asia/Bangkok", true],
+  ["moto3", "Großer Preis von Katar", "Lusail International Circuit, Katar", "2027-03-14", "17:00", "Asia/Qatar", false],
+  ["moto3", "Großer Preis von Brasilien", "Autódromo Ayrton Senna, Goiânia", "2027-04-04", "12:00", "America/Sao_Paulo", true],
+  ["moto3", "Großer Preis von Argentinien", "Autódromo Oscar y Juan Gálvez, Buenos Aires", "2027-04-11", "12:00", "America/Argentina/Buenos_Aires", true],
+  ["moto3", "Großer Preis der USA", "Circuit of the Americas, Austin", "2027-04-25", "11:00", "America/Chicago", false],
+  ["moto3", "Großer Preis von Spanien", "Circuito de Jerez", "2027-05-09", "12:00", "Europe/Madrid", true],
+  ["moto3", "Großer Preis von Frankreich", "Circuit Bugatti, Le Mans", "2027-05-16", "12:00", "Europe/Paris", true],
+  ["moto3", "Großer Preis von Italien", "Autodromo del Mugello", "2027-05-30", "12:00", "Europe/Rome", true],
+  ["moto3", "Großer Preis von Katalonien", "Circuit de Barcelona-Catalunya", "2027-06-13", "12:00", "Europe/Madrid", true],
+  ["moto3", "Großer Preis der Niederlande", "TT Circuit Assen", "2027-06-27", "13:00", "Europe/Amsterdam", false],
   ["moto3", "Großer Preis von Deutschland", "Sachsenring", "2027-07-11", "11:00", "Europe/Berlin", false],
-  ["moto3", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "11:00", "Europe/Prague", false],
-  ["moto3", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "10:00", "Europe/London", false],
-  ["moto3", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "11:00", "Europe/Vienna", false],
-  ["moto3", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "11:00", "Europe/Rome", false],
-  ["moto3", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "11:00", "Europe/Madrid", false],
-  ["moto3", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "11:00", "Europe/Lisbon", false],
+  ["moto3", "Großer Preis von Tschechien", "Automotodrom Brno", "2027-07-18", "13:00", "Europe/Prague", false],
+  ["moto3", "Großer Preis von Großbritannien", "Silverstone Circuit", "2027-08-15", "12:00", "Europe/London", true],
+  ["moto3", "Großer Preis von Österreich", "Red Bull Ring, Spielberg", "2027-08-29", "12:00", "Europe/Vienna", true],
+  ["moto3", "Großer Preis von San Marino", "Misano World Circuit", "2027-09-12", "12:00", "Europe/Rome", true],
+  ["moto3", "Großer Preis von Aragón", "MotorLand Aragón, Alcañiz", "2027-09-19", "12:00", "Europe/Madrid", true],
+  ["moto3", "Großer Preis von Portugal", "Autódromo Internacional do Algarve, Portimão", "2027-10-03", "12:00", "Europe/Lisbon", true],
   ["moto3", "Großer Preis von Japan", "Mobility Resort Motegi", "2027-10-17", "11:00", "Asia/Tokyo", false],
-  ["moto3", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "12:00", "Asia/Kuala_Lumpur", false],
-  ["moto3", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "12:00", "Asia/Makassar", false],
-  ["moto3", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "11:00", "Australia/Adelaide", false],
-  ["moto3", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "11:00", "Europe/Madrid", false],
+  ["moto3", "Großer Preis von Malaysia", "Sepang International Circuit, Malaysia", "2027-10-24", "12:00", "Asia/Kuala_Lumpur", true],
+  ["moto3", "Großer Preis von Indonesien", "Mandalika International Circuit, Lombok", "2027-10-31", "12:00", "Asia/Makassar", true],
+  ["moto3", "Großer Preis von Australien", "Straßenkurs Adelaide", "2027-11-14", "13:30", "Australia/Adelaide", false],
+  ["moto3", "Großer Preis von Valencia", "Circuit Ricardo Tormo, Valencia", "2027-11-28", "12:00", "Europe/Madrid", true],
 
   // ───────── Formel E · Saison 2026/27 (Doppelrennen = zwei Termine) ─────────
   ["formel-e", "Mexico City E-Prix", "Autódromo Hermanos Rodríguez, Mexiko-Stadt", "2027-01-16", "15:05", "America/Mexico_City", false],
@@ -459,7 +452,7 @@ const RENNEN = [
   ["24h-daytona", "Rolex 24 At Daytona", "Daytona International Speedway, Florida", "2027-01-30", "13:40", "America/New_York", false],
 
   // ───────── 24h Dubai (2027 wegen der Lage am Golf nach Kyalami verlegt; auch in 24H Series) ─────────
-  ["24h-dubai", "24 Stunden von Kyalami (statt Dubai)", "Kyalami Grand Prix Circuit, Südafrika", "2027-01-09", "12:00", "Africa/Johannesburg", true],
+  ["24h-dubai", "24 Stunden von Kyalami (statt Dubai)", "Kyalami Grand Prix Circuit, Südafrika", "2027-01-09", "13:00", "Africa/Johannesburg", true],
 
   // ───────── 24h Nürburgring (auch in IGTC) ─────────
   ["24h-nbr", "24 Stunden Nürburgring", "Nürburgring-Nordschleife", "2027-05-29", "15:30", "Europe/Berlin", false],
@@ -521,8 +514,6 @@ const RENNEN = [
   ["wsbk", "China · Lauf 2", "Shanghai International Circuit", "2027-10-31", "14:00", "Asia/Shanghai", false],
 
   // ───────── Super GT · Rest 2026 (Finale Motegi als Doppelveranstaltung) ─────────
-  ["supergt", "Motegi · Rennen 1", "Mobility Resort Motegi, Japan", "2026-11-07", "13:30", "Asia/Tokyo", false],
-  ["supergt", "Motegi · Finale (300 km)", "Mobility Resort Motegi, Japan", "2026-11-08", "13:00", "Asia/Tokyo", false],
 
   // ───────── Super GT · 2027 ─────────
   ["supergt", "Okayama", "Okayama International Circuit", "2027-04-04", "13:30", "Asia/Tokyo", false],
@@ -556,7 +547,6 @@ const RENNEN = [
   ["elms", "4 Stunden von Portimão", "Autódromo Internacional do Algarve, Portugal", "2027-10-02", "15:00", "Europe/Lisbon", false],
 
   // ───────── NASCAR O'Reilly Series · Rest 2026 (Zeiten in US-Ostküstenzeit) ─────────
-  ["nascar-oreilly", "Championship Race", "Homestead-Miami Speedway, Florida", "2026-11-07", "17:00", "America/New_York", true],
 
   // ───────── NASCAR O'Reilly Series · 2027 (Startzeiten folgen) ─────────
   ["nascar-oreilly", "Daytona", "Daytona International Speedway", "2027-02-20", "17:00", "America/New_York", false],
@@ -786,7 +776,7 @@ const RENNEN = [
   ["lmcup", "Portimão", "Autódromo Internacional do Algarve, Portugal", "2027-10-02", "10:30", "Europe/Lisbon", false],
 
   // ───────── 24H Series · 2027 (Europa vorläufig; Kyalami auch in „24h Dubai“) ─────────
-  ["24h-series", "24 Stunden von Kyalami (statt Dubai)", "Kyalami Grand Prix Circuit, Südafrika", "2027-01-09", "12:00", "Africa/Johannesburg", true],
+  ["24h-series", "24 Stunden von Kyalami (statt Dubai)", "Kyalami Grand Prix Circuit, Südafrika", "2027-01-09", "13:00", "Africa/Johannesburg", true],
   ["24h-series", "12 Stunden von Mugello", "Mugello Circuit, Italien", "2027-03-20", "11:00", "Europe/Rome", false],
   ["24h-series", "12 Stunden von Spa-Francorchamps", "Circuit de Spa-Francorchamps, Belgien", "2027-04-10", "11:00", "Europe/Brussels", false],
   ["24h-series", "12 Stunden vom Red Bull Ring", "Red Bull Ring, Spielberg, Österreich", "2027-05-15", "11:00", "Europe/Vienna", false],
@@ -838,23 +828,23 @@ const RENNEN = [
   ["iomtt", "Sportbike TT · Rennen 2", "Snaefell Mountain Course, Isle of Man", "2027-06-12", "13:45", "Europe/Isle_of_Man", false],
 
   // ───────── AMA Supercross · 2027 (Abendveranstaltungen, Zeit = Beginn der Night Show, geschätzt) ─────────
-  ["supercross", "Anaheim 1", "Angel Stadium, Anaheim, Kalifornien", "2027-01-09", "19:00", "America/Los_Angeles", false],
-  ["supercross", "San Diego", "Snapdragon Stadium, San Diego, Kalifornien", "2027-01-16", "19:00", "America/Los_Angeles", false],
-  ["supercross", "Anaheim 2", "Angel Stadium, Anaheim, Kalifornien", "2027-01-23", "19:00", "America/Los_Angeles", false],
-  ["supercross", "San Antonio", "Alamodome, San Antonio, Texas", "2027-01-30", "19:00", "America/Chicago", false],
-  ["supercross", "Tampa", "Raymond James Stadium, Tampa, Florida", "2027-02-06", "19:00", "America/New_York", false],
-  ["supercross", "Glendale", "State Farm Stadium, Glendale, Arizona", "2027-02-13", "19:00", "America/Phoenix", false],
-  ["supercross", "Detroit", "Ford Field, Detroit, Michigan", "2027-02-20", "19:00", "America/Detroit", false],
-  ["supercross", "Arlington", "AT&T Stadium, Arlington, Texas", "2027-02-27", "19:00", "America/Chicago", false],
-  ["supercross", "Daytona", "Daytona International Speedway, Florida", "2027-03-06", "19:00", "America/New_York", false],
-  ["supercross", "Indianapolis", "Lucas Oil Stadium, Indianapolis", "2027-03-13", "19:00", "America/Indiana/Indianapolis", false],
-  ["supercross", "Seattle", "Lumen Field, Seattle, Washington", "2027-03-20", "19:00", "America/Los_Angeles", false],
-  ["supercross", "Foxborough", "Gillette Stadium, Foxborough, Massachusetts", "2027-04-03", "19:00", "America/New_York", false],
-  ["supercross", "Baltimore", "M&T Bank Stadium, Baltimore, Maryland", "2027-04-10", "19:00", "America/New_York", false],
-  ["supercross", "East Rutherford", "MetLife Stadium, East Rutherford, New Jersey", "2027-04-17", "19:00", "America/New_York", false],
-  ["supercross", "Pittsburgh", "Acrisure Stadium, Pittsburgh, Pennsylvania", "2027-04-24", "19:00", "America/New_York", false],
-  ["supercross", "Denver", "Empower Field at Mile High, Denver, Colorado", "2027-05-01", "19:00", "America/Denver", false],
-  ["supercross", "Salt Lake City (Finale)", "Rice-Eccles Stadium, Salt Lake City, Utah", "2027-05-15", "19:00", "America/Denver", false],
+  ["supercross", "Anaheim 1", "Angel Stadium, Anaheim, Kalifornien", "2027-01-09", "16:00", "America/Los_Angeles", true],
+  ["supercross", "San Diego", "Snapdragon Stadium, San Diego, Kalifornien", "2027-01-16", "16:00", "America/Los_Angeles", true],
+  ["supercross", "Anaheim 2", "Angel Stadium, Anaheim, Kalifornien", "2027-01-23", "16:00", "America/Los_Angeles", true],
+  ["supercross", "San Antonio", "Alamodome, San Antonio, Texas", "2027-01-30", "18:00", "America/Chicago", true],
+  ["supercross", "Tampa", "Raymond James Stadium, Tampa, Florida", "2027-02-06", "19:00", "America/New_York", true],
+  ["supercross", "Glendale", "State Farm Stadium, Glendale, Arizona", "2027-02-13", "17:00", "America/Phoenix", true],
+  ["supercross", "Detroit", "Ford Field, Detroit, Michigan", "2027-02-20", "19:00", "America/Detroit", true],
+  ["supercross", "Arlington", "AT&T Stadium, Arlington, Texas", "2027-02-27", "18:00", "America/Chicago", true],
+  ["supercross", "Daytona", "Daytona International Speedway, Florida", "2027-03-06", "19:00", "America/New_York", true],
+  ["supercross", "Indianapolis", "Lucas Oil Stadium, Indianapolis", "2027-03-13", "19:00", "America/Indiana/Indianapolis", true],
+  ["supercross", "Seattle", "Lumen Field, Seattle, Washington", "2027-03-20", "16:00", "America/Los_Angeles", true],
+  ["supercross", "Foxborough", "Gillette Stadium, Foxborough, Massachusetts", "2027-04-03", "19:00", "America/New_York", true],
+  ["supercross", "Baltimore", "M&T Bank Stadium, Baltimore, Maryland", "2027-04-10", "15:00", "America/New_York", true],
+  ["supercross", "East Rutherford", "MetLife Stadium, East Rutherford, New Jersey", "2027-04-17", "19:00", "America/New_York", true],
+  ["supercross", "Pittsburgh", "Acrisure Stadium, Pittsburgh, Pennsylvania", "2027-04-24", "19:00", "America/New_York", true],
+  ["supercross", "Denver", "Empower Field at Mile High, Denver, Colorado", "2027-05-08", "17:00", "America/Denver", true],
+  ["supercross", "Salt Lake City (Finale)", "Rice-Eccles Stadium, Salt Lake City, Utah", "2027-05-15", "17:00", "America/Denver", true],
 
   // ───────── AMA Pro Motocross · 2027 (Zeit = erster Lauf, geschätzt) ─────────
   ["promx", "Fox Raceway National", "Fox Raceway, Pala, Kalifornien", "2027-05-29", "13:00", "America/Los_Angeles", false],
